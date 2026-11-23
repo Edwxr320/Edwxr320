@@ -23,7 +23,7 @@
 ## Sobre mí
 
 <!-- ✏️ TEXTO: actualiza el ciclo cuando avances. -->
-Soy Ingeniero de Software con IA con habilidades en JavaScript, PHP, Python, MySQL, Git y Scrum. Me caracterizo por la responsabilidad, el aprendizaje continuo y el trabajo en equipo. Desarrollo e-commerce completos y modelos de visión por computadora con TensorFlow y Keras, integrando web y Machine Learning para resolver problemas reales. Mi misión es diseñar arquitecturas web escalables con IA para optimizar procesos y generar valor medible en producción.  
+Estudiante de quinto ciclo de Ingeniería de Software con Inteligencia Artificial en SENATI, becario del programa Beca 18 – PRONABEC, interesado en desarrollo de software, backend e inteligencia artificial.  
 ## Tecnologías
 
 <!-- ✏️ ICONOS: vienen de skillicons.dev. Para agregar uno, añade su id al parámetro i= (lista en https://skillicons.dev).
