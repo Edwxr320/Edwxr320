@@ -72,7 +72,7 @@ Tienda de tecnología con catálogo, cuentas, carrito, checkout transaccional y 
 - Ejecución de pruebas documentada el 24/10/2026: 853 aserciones aprobadas y 0 fallidas en 10 suites, usando Bash, curl y Playwright.
 
 **Tecnologías:** PHP 8 · PDO · MySQL/MariaDB · PostgreSQL · Supabase · Playwright  
-[Repositorio y documentación](https://github.com/Edwxr320/web-capi-barato) · [Demo](https://web-capi-barato.vercel.app/)
+[Repositorio y documentación](https://github.com/Edwxr320/web-capi-barato) (demo temporalmente no enlazada mientras se reactiva Supabase)
 
 > La disponibilidad de las funciones conectadas a PostgreSQL y Storage depende del estado del proyecto Supabase.
 
